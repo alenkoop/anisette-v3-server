@@ -1,0 +1,8 @@
+{
+    "servers": [
+        {
+            "name": "alenkoop",
+            "address": "https://anisette-v3-server-058w.onrender.com"
+        }
+    ]
+}
